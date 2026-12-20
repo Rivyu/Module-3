@@ -14,7 +14,22 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
-## Output
+```
+import re
 
+words = ["apple", "banana", "grapes", "mango", "cherry", "kiwi"]
+
+result = []
+
+for word in words:
+    if not re.search('e', word):
+        result.append(word)
+
+print("Words without the letter 'e':", result)
+```
+## Output
+```
+Words without the letter 'e': ['banana', 'mango', 'kiwi']
+```
 ## Result
+The Python program to filter and return all elements from a list that do not contain the letter 'e' using regular expressions was executed successfully.
